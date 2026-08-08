@@ -237,7 +237,7 @@ function UnifiedIPSection({
                         viewport={{ once: true, margin: "-80px", amount: 0.3 }}
                         className={`md:col-span-3 ${isEven ? "md:col-start-3" : ""}`}
                     >
-                        <p className="text-lg md:text-xl leading-relaxed text-foreground font-light">
+                        <p className="text-lg md:text-xl leading-relaxed text-muted-foreground font-light">
                             {section.description}
                         </p>
                     </motion.div>
@@ -292,10 +292,10 @@ export default function IntellectualPropertyPage() {
             <div className="text-xs md:text-sm font-mono text-primary/70 tracking-[0.3em] mb-6 uppercase">
                 Asset Protection Strategy
             </div>
-            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1]">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-[1]">
                 Intellectual <span className="stroked-text">Property</span>
             </h1>
-            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-foreground max-w-4xl mx-auto font-light tracking-tight">
+            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-4xl mx-auto font-light tracking-tight">
                 Protecting Research-Driven Innovation
             </p>
         </motion.div>
@@ -309,7 +309,7 @@ export default function IntellectualPropertyPage() {
         >
             <div className="relative">
                 <div className="absolute -left-8 md:-left-16 top-0 bottom-0 w-px bg-gradient-to-b from-primary/50 via-primary/20 to-transparent hidden md:block" />
-                <p className="text-xl md:text-2xl leading-[1.8] text-foreground md:pl-4 font-light">
+                <p className="text-xl md:text-2xl leading-[1.8] text-muted-foreground md:pl-4 font-light">
                     Depth X considers intellectual property protection an integral part of the research process. Our approach ensures that scientific exploration, experimental development, and applied innovation are aligned with a long-term intellectual property strategy.
                 </p>
             </div>

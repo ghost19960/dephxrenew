@@ -69,10 +69,10 @@ export default function ContactPage() {
         <div className="text-xs md:text-sm font-mono text-primary/70 tracking-[0.3em] mb-6 uppercase">
           Corporate & Institutional Contact
         </div>
-        <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1]">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-[1]">
           Get in <span className="stroked-text">Touch</span>
         </h1>
-        <p className="mt-8 text-xl md:text-2xl text-foreground max-w-3xl mx-auto font-light tracking-tight leading-relaxed">
+        <p className="mt-8 text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto font-light tracking-tight leading-relaxed">
           Pioneering research-driven deep technology. Reach out for scientific collaboration, institutional partnerships, IP inquiries, or direct contact.
         </p>
       </motion.div>
@@ -103,7 +103,7 @@ export default function ContactPage() {
             <p className="text-sm font-mono text-primary/80 mb-6">
               Company No. <span className="font-semibold text-foreground">{contact.companyNumber}</span>
             </p>
-            <div className="space-y-3 text-sm text-foreground font-light leading-relaxed border-t border-border/40 pt-4">
+            <div className="space-y-3 text-sm text-muted-foreground font-light leading-relaxed border-t border-border/40 pt-4">
               <div className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-primary" />
                 <span>Incorporated in England & Wales</span>
@@ -115,7 +115,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="mt-8 pt-4 border-t border-border/40 flex items-center justify-between text-xs font-mono text-foreground">
+          <div className="mt-8 pt-4 border-t border-border/40 flex items-center justify-between text-xs font-mono text-muted-foreground">
             <span>Jurisdiction</span>
             <span className="text-foreground font-medium">United Kingdom</span>
           </div>
@@ -142,8 +142,8 @@ export default function ContactPage() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-4 text-foreground">
               London Headquarters
             </h2>
-            <address className="not-italic text-foreground font-light text-base md:text-lg leading-relaxed mb-6 space-y-1">
-              <p className="font-normal text-foreground">{contact.registeredAddress.street}</p>
+            <address className="not-italic text-muted-foreground font-light text-base md:text-lg leading-relaxed mb-6 space-y-1">
+              <p className="font-normal text-muted-foreground">{contact.registeredAddress.street}</p>
               <p>{contact.registeredAddress.district}, {contact.registeredAddress.city}</p>
               <p>{contact.registeredAddress.country}, {contact.registeredAddress.postcode}</p>
             </address>
@@ -166,7 +166,7 @@ export default function ContactPage() {
                 </>
               )}
             </button>
-            <span className="text-xs font-mono text-foreground">London, UK</span>
+            <span className="text-xs font-mono text-muted-foreground">London, UK</span>
           </div>
         </motion.div>
 
@@ -191,7 +191,7 @@ export default function ContactPage() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-2 text-foreground">
               Official Contact
             </h2>
-            <p className="text-sm text-foreground font-light mb-6">
+            <p className="text-sm text-muted-foreground font-light mb-6">
               Primary channel for scientific, legal, and operational inquiries.
             </p>
 
@@ -215,7 +215,7 @@ export default function ContactPage() {
               >
                 <div className="flex items-center gap-3">
                   <Phone className="w-5 h-5 text-primary" />
-                  <span className="font-mono text-sm text-foreground group-hover/phone:text-primary transition-colors">
+                  <span className="font-mono text-sm text-muted-foreground group-hover/phone:text-primary transition-colors">
                     {contact.phone}
                   </span>
                 </div>
@@ -241,7 +241,7 @@ export default function ContactPage() {
                 </>
               )}
             </button>
-            <span className="text-xs font-mono text-foreground">SLA: ~24h</span>
+            <span className="text-xs font-mono text-muted-foreground">SLA: ~24h</span>
           </div>
         </motion.div>
       </div>
@@ -255,10 +255,10 @@ export default function ContactPage() {
         variants={heroVariants}
       >
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs font-mono text-foreground uppercase tracking-widest mb-2">
+          <p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-2">
             {contact.companyName} • Reg. No. {contact.companyNumber}
           </p>
-          <p className="text-sm text-foreground/80 font-light">
+          <p className="text-sm text-muted-foreground/80 font-light">
             {contact.registeredAddress.full}
           </p>
         </div>

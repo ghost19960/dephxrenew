@@ -227,7 +227,7 @@ function UnifiedCollaborationSection({
                         viewport={{ once: true, margin: "-80px", amount: 0.3 }}
                         className={`md:col-span-3 ${isEven ? "md:col-start-3" : ""}`}
                     >
-                        <p className="text-lg md:text-xl leading-relaxed text-foreground font-light">
+                        <p className="text-lg md:text-xl leading-relaxed text-muted-foreground font-light">
                             {section.description}
                         </p>
                     </motion.div>
@@ -282,10 +282,10 @@ export default function CollaborationPage() {
             <div className="text-xs md:text-sm font-mono text-primary/70 tracking-[0.3em] mb-6 uppercase">
                 Global Engagement
             </div>
-            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1]">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-[1]">
                 Collaboration & <span className="stroked-text">Partnerships</span>
             </h1>
-            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-foreground max-w-4xl mx-auto font-light tracking-tight">
+            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-4xl mx-auto font-light tracking-tight">
                 Selective Collaboration for High-Impact Research
             </p>
         </motion.div>
@@ -299,7 +299,7 @@ export default function CollaborationPage() {
         >
             <div className="relative">
                 <div className="absolute -left-8 md:-left-16 top-0 bottom-0 w-px bg-gradient-to-b from-primary/50 via-primary/20 to-transparent hidden md:block" />
-                <p className="text-xl md:text-2xl leading-[1.8] text-foreground md:pl-4 font-light mb-8">
+                <p className="text-xl md:text-2xl leading-[1.8] text-muted-foreground md:pl-4 font-light mb-8">
                     Depth X engages in selective and purpose-driven collaborations that align with its research-first philosophy and long-term scientific objectives. Our collaborations are structured around key strategic pillars:
                 </p>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:pl-4 pt-4 border-t border-border/40">
@@ -311,7 +311,7 @@ export default function CollaborationPage() {
                     ].map((pillar) => (
                         <div key={pillar} className="flex items-center gap-2">
                             <span className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
-                            <span className="text-sm font-mono text-foreground/80 tracking-wide">{pillar}</span>
+                            <span className="text-sm font-mono text-muted-foreground tracking-wide">{pillar}</span>
                         </div>
                     ))}
                 </div>
@@ -358,7 +358,7 @@ export default function CollaborationPage() {
                         <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">
                             Engagement Process
                         </h2>
-                        <p className="text-lg text-foreground font-light leading-relaxed mb-4">
+                        <p className="text-lg text-muted-foreground font-light leading-relaxed mb-4">
                             Organizations and institutions interested in collaboration are invited to initiate contact with a clear description of their research interest, proposed scope of engagement, and expected outcomes. Each proposal is reviewed carefully to ensure alignment with Depth X&apos;s mission and research strategy.
                         </p>
                         <p className="text-sm font-mono text-primary/80">

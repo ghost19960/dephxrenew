@@ -236,7 +236,7 @@ function UnifiedPublicationSection({
                         viewport={{ once: true, margin: "-80px", amount: 0.3 }}
                         className={`md:col-span-3 ${isEven ? "md:col-start-3" : ""}`}
                     >
-                        <p className="text-lg md:text-xl leading-relaxed text-foreground font-light">
+                        <p className="text-lg md:text-xl leading-relaxed text-muted-foreground font-light">
                             {section.description}
                         </p>
                     </motion.div>
@@ -291,10 +291,10 @@ export default function PublicationsPage() {
             <div className="text-xs md:text-sm font-mono text-primary/70 tracking-[0.3em] mb-6 uppercase">
                 Scholarly Output
             </div>
-            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1]">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-[1]">
                 Publications & <span className="stroked-text">Research Output</span>
             </h1>
-            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-foreground max-w-4xl mx-auto font-light tracking-tight">
+            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-4xl mx-auto font-light tracking-tight">
                 Advancing Knowledge Through Structured Research
             </p>
         </motion.div>
@@ -308,7 +308,7 @@ export default function PublicationsPage() {
         >
             <div className="relative">
                 <div className="absolute -left-8 md:-left-16 top-0 bottom-0 w-px bg-gradient-to-b from-primary/50 via-primary/20 to-transparent hidden md:block" />
-                <p className="text-xl md:text-2xl leading-[1.8] text-foreground md:pl-4 font-light">
+                <p className="text-xl md:text-2xl leading-[1.8] text-muted-foreground md:pl-4 font-light">
                     Depth X contributes to scientific and applied knowledge through carefully managed research outputs. Our publications reflect ongoing investigations into emerging systems and serve to establish foundational frameworks without disclosing protected implementations. All publications are coordinated with intellectual property strategies to ensure alignment between knowledge dissemination and innovation protection.
                 </p>
             </div>
@@ -346,7 +346,7 @@ export default function PublicationsPage() {
                 <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-6">
                     Publication at Depth X serves science first, and application second.
                 </h3>
-                <p className="text-lg md:text-xl text-foreground leading-relaxed font-light">
+                <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-light">
                     Coordinating open scholarly dissemination with defensible innovation protection.
                 </p>
             </div>

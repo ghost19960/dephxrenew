@@ -128,11 +128,11 @@ export default function AboutPage() {
           <span>{contactInfo.companyName} • Reg. No. {contactInfo.companyNumber}</span>
         </div>
 
-        <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1] max-w-5xl mx-auto">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-[1] max-w-5xl mx-auto">
           Scientific Inquiry Precedes <span className="stroked-text">Product Development</span>
         </h1>
 
-        <p className="mt-8 text-lg sm:text-xl md:text-2xl text-foreground max-w-3xl mx-auto font-light tracking-tight leading-relaxed">
+        <p className="mt-8 text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto font-light tracking-tight leading-relaxed">
           Depth X exists to explore, formalize, and validate the integration of physical environments, digital intelligence, and human behavior.
         </p>
 
@@ -140,19 +140,19 @@ export default function AboutPage() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto mt-12 p-4 rounded-3xl bg-card/60 border border-border/60 backdrop-blur-md">
           <div className="p-4 text-center border-r border-border/40 last:border-r-0">
             <div className="text-2xl sm:text-3xl font-bold font-mono text-foreground">100%</div>
-            <div className="text-xs font-mono text-foreground mt-1">Independent Research</div>
+            <div className="text-xs font-mono text-muted-foreground mt-1">Independent Research</div>
           </div>
           <div className="p-4 text-center border-r border-border/40 last:border-r-0">
             <div className="text-2xl sm:text-3xl font-bold font-mono text-primary">4-Stage</div>
-            <div className="text-xs font-mono text-foreground mt-1">Research Pipeline</div>
+            <div className="text-xs font-mono text-muted-foreground mt-1">Research Pipeline</div>
           </div>
           <div className="p-4 text-center border-r border-border/40 last:border-r-0">
             <div className="text-2xl sm:text-3xl font-bold font-mono text-foreground">London, UK</div>
-            <div className="text-xs font-mono text-foreground mt-1">Global Headquarters</div>
+            <div className="text-xs font-mono text-muted-foreground mt-1">Global Headquarters</div>
           </div>
           <div className="p-4 text-center">
             <div className="text-2xl sm:text-3xl font-bold font-mono text-accent">Patent-Backed</div>
-            <div className="text-xs font-mono text-foreground mt-1">Protected Innovation</div>
+            <div className="text-xs font-mono text-muted-foreground mt-1">Protected Innovation</div>
           </div>
         </div>
       </motion.div>
@@ -175,7 +175,7 @@ export default function AboutPage() {
         <blockquote className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-foreground leading-snug mb-6">
           &ldquo;Science comes first. Lasting innovation is not the result of surface-level solutions, but of sustained exploration beneath them.&rdquo;
         </blockquote>
-        <p className="text-foreground font-light text-base md:text-lg">
+        <p className="text-muted-foreground font-light text-base md:text-lg">
           We focus on depth — <span className="text-foreground font-medium underline decoration-primary decoration-2 underline-offset-4">because depth endures</span>.
         </p>
       </motion.div>
@@ -189,7 +189,7 @@ export default function AboutPage() {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">
             From Research to <span className="stroked-text">Impact</span>
           </h2>
-          <p className="mt-4 text-foreground font-light text-lg max-w-2xl mx-auto">
+          <p className="mt-4 text-muted-foreground font-light text-lg max-w-2xl mx-auto">
             Every applied outcome in Depth X follows a disciplined 4-stage scientific progression to maintain total integrity and defensibility.
           </p>
         </div>
@@ -224,12 +224,12 @@ export default function AboutPage() {
                   <p className="text-xs font-mono text-primary/80 mb-4 uppercase tracking-wider">
                     {step.tagline}
                   </p>
-                  <p className="text-sm text-foreground font-light leading-relaxed">
+                  <p className="text-sm text-muted-foreground font-light leading-relaxed">
                     {step.description}
                   </p>
                 </div>
 
-                <div className="mt-8 pt-4 border-t border-border/40 flex items-center justify-between text-xs font-mono text-foreground">
+                <div className="mt-8 pt-4 border-t border-border/40 flex items-center justify-between text-xs font-mono text-muted-foreground">
                   <span>Phase {idx + 1}</span>
                   <ChevronRight className="w-4 h-4 text-primary group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -284,13 +284,13 @@ export default function AboutPage() {
             {aboutSections[activeTab + 1]?.title}
           </h3>
 
-          <div className="text-base sm:text-lg text-foreground font-light leading-relaxed space-y-4">
+          <div className="text-base sm:text-lg text-muted-foreground font-light leading-relaxed space-y-4">
             <p>
               {aboutSections[activeTab + 1]?.content}
             </p>
           </div>
 
-          <div className="mt-8 pt-6 border-t border-border/40 flex items-center justify-between text-xs font-mono text-foreground">
+          <div className="mt-8 pt-6 border-t border-border/40 flex items-center justify-between text-xs font-mono text-muted-foreground">
             <span>Verified Organizational Mandate</span>
             <span className="text-primary font-medium">{contactInfo.companyName}</span>
           </div>
@@ -306,7 +306,7 @@ export default function AboutPage() {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">
             Bridging <span className="stroked-text">Theory & Reality</span>
           </h2>
-          <p className="mt-4 text-foreground font-light text-lg max-w-2xl mx-auto">
+          <p className="mt-4 text-muted-foreground font-light text-lg max-w-2xl mx-auto">
             Modern technological challenges exist at the intersection of three fundamental vectors.
           </p>
         </div>
@@ -335,12 +335,12 @@ export default function AboutPage() {
                   <h3 className="text-2xl font-bold tracking-tight text-foreground mb-3">
                     {axis.title}
                   </h3>
-                  <p className="text-sm text-foreground font-light leading-relaxed">
+                  <p className="text-sm text-muted-foreground font-light leading-relaxed">
                     {axis.desc}
                   </p>
                 </div>
 
-                <div className="mt-8 pt-4 border-t border-border/40 flex items-center gap-2 text-xs font-mono text-foreground">
+                <div className="mt-8 pt-4 border-t border-border/40 flex items-center gap-2 text-xs font-mono text-muted-foreground">
                   <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
                   <span>Validated Research Area</span>
                 </div>
@@ -359,7 +359,7 @@ export default function AboutPage() {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">
             Our <span className="stroked-text">Milestones</span>
           </h2>
-          <p className="mt-4 text-foreground font-light text-lg max-w-2xl mx-auto">
+          <p className="mt-4 text-muted-foreground font-light text-lg max-w-2xl mx-auto">
             Key breakthroughs, patent filings, and milestones defining Depth X&apos;s trajectory.
           </p>
         </div>
@@ -384,7 +384,7 @@ export default function AboutPage() {
           Interested in Research Collaboration or IP Licensing?
         </h2>
 
-        <p className="text-foreground font-light text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+        <p className="text-muted-foreground font-light text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
           Depth X actively engages with academic institutions, industrial research labs, and venture partners committed to scientific depth.
         </p>
 

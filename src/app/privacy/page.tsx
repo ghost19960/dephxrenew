@@ -35,7 +35,7 @@ export default function PrivacyPolicyPage() {
               return (
                 <div key={index}>
                   <h2 className="text-2xl font-semibold mb-4 text-primary">{firstLine}</h2>
-                  <p className="text-foreground leading-relaxed">
+                  <p className="text-muted-foreground leading-relaxed">
                     {content}
                   </p>
                 </div>

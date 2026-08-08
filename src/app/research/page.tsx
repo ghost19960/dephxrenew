@@ -250,7 +250,7 @@ function UnifiedResearchSection({
                         viewport={{ once: true, margin: "-80px", amount: 0.3 }}
                         className={`md:col-span-3 ${isEven ? "md:col-start-3" : ""}`}
                     >
-                        <p className="text-lg md:text-xl leading-relaxed text-foreground font-light">
+                        <p className="text-lg md:text-xl leading-relaxed text-muted-foreground font-light">
                             {section.description}
                         </p>
                     </motion.div>
@@ -305,10 +305,10 @@ export default function ResearchPage() {
             <div className="text-xs md:text-sm font-mono text-primary/70 tracking-[0.3em] mb-6 uppercase">
                 Research Division
             </div>
-            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1]">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-[1]">
                 Research <span className="stroked-text">Domains</span>
             </h1>
-            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-foreground max-w-4xl mx-auto font-light tracking-tight">
+            <p className="mt-8 text-xl md:text-2xl lg:text-3xl text-muted-foreground max-w-4xl mx-auto font-light tracking-tight">
                 Defining the Scientific Foundations of Emerging Systems
             </p>
         </motion.div>
@@ -322,7 +322,7 @@ export default function ResearchPage() {
         >
             <div className="relative">
                 <div className="absolute -left-8 md:-left-16 top-0 bottom-0 w-px bg-gradient-to-b from-primary/50 via-primary/20 to-transparent hidden md:block" />
-                <p className="text-xl md:text-2xl leading-[1.8] text-foreground md:pl-4 font-light">
+                <p className="text-xl md:text-2xl leading-[1.8] text-muted-foreground md:pl-4 font-light">
                     Depth X conducts research across carefully selected domains where physical environments, intelligent systems, and human interaction converge. Our domains are defined not by products, but by scientific questions and applied research challenges.
                 </p>
             </div>
@@ -374,7 +374,7 @@ export default function ResearchPage() {
                 <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-6">
                     Exploring Beneath the Surface.
                 </h3>
-                <p className="text-lg md:text-xl text-foreground leading-relaxed font-light">
+                <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-light">
                     We focus on depth — because depth endures.
                 </p>
             </div>
