@@ -1,0 +1,85 @@
+# **Vibe Coding Prompt for DepthX Innovations Website**
+
+## **1. Core Project Identity**
+
+-   **Project Name:** DepthX Innovations Corporate Website
+-   **Core Concept:** A modern, immersive, and professional digital showcase for a forward-thinking technology company that transforms scientific research into patented innovations.
+-   **Primary Goal:** Attract investors, partners, and top-tier talent by communicating a strong brand identity synonymous with innovation, quality, and progress.
+-   **Key Vibe:** Sleek, professional, futuristic, clean, interactive, and premium. The user experience should feel like a journey into the future of technology.
+
+---
+
+## **2. Technology Stack & Rules**
+
+You MUST adhere strictly to the existing technology stack. Do not introduce new frameworks or libraries unless explicitly asked.
+
+-   **Framework:** **Next.js 15** (with App Router).
+-   **Language:** **TypeScript**.
+-   **UI Library:** **React**. Default to functional components with hooks.
+-   **UI Components:** **ShadCN UI**. These are the primary building blocks. They are located in `src/components/ui`. Always prefer using an existing ShadCN component over creating a new one.
+-   **Styling:** **Tailwind CSS**. Use utility classes directly. Colors and themes are managed via CSS variables in `src/app/globals.css`. Do NOT use arbitrary colors (e.g., `text-red-500`); use theme variables like `text-primary`, `bg-background`, etc.
+-   **Animations:** **Framer Motion**. Used for page transitions and complex animations.
+-   **State Management:** **Zustand**. All application data is managed through a single Zustand store located at `src/lib/store.ts`. This store persists data to `localStorage` to simulate a backend for this static site.
+-   **Icons:** **Lucide-React**. Use icons from this library exclusively.
+-   **Data:** **Local & Static**. ALL data is currently hard-coded in `src/lib/data.ts` and managed via the Zustand store. There is NO live database. To add, edit, or delete data, you must modify the store's methods (`addProject`, `updateTeamMember`, etc.) in `src/lib/store.ts`.
+
+---
+
+## **3. Filesystem & Component Architecture**
+
+-   **Pages:** Located in `src/app/`. Each page directory (e.g., `src/app/about/`) contains a `page.tsx`.
+-   **Layouts:** The root layout is `src/app/layout.tsx`. The admin section has its own layout at `src/app/admin/layout.tsx`.
+-   **Reusable Components:**
+    -   `src/components/layout/`: Site-wide layout components like `Header.tsx`, `PageWrapper.tsx`, and `FloatingNav.tsx`.
+    -   `src/components/ui/`: All ShadCN components and custom base components like `GlassCard.tsx` and `AnimatedLogo.tsx`. This is your primary toolkit for UI elements.
+    -   `src/components/[feature]/`: Components specific to a feature or page (e.g., `src/components/home/`, `src/components/projects/`).
+-   **Logic & Data:**
+    -   `src/lib/data.ts`: The source of truth for all hard-coded site content (projects, team members, etc.).
+    -   `src/lib/store.ts`: The Zustand store for managing all application state. **All data modifications happen here.**
+    -   `src/lib/utils.ts`: Contains the `cn` utility function for merging Tailwind classes.
+
+---
+
+## **4. Design System & UI Rules**
+
+-   **Visual Style:** **Glassmorphism**. The primary card/container style is the `GlassCard` component (`src/components/ui/GlassCard.tsx`). Use it for nearly all container elements to maintain a consistent, layered "glass" look.
+-   **Color Palette:** Managed in `src/app/globals.css`.
+    -   **Primary:** A deep, professional blue.
+    -   **Accent:** A vibrant secondary color for highlights.
+    -   **Themes:** Supports both **light and dark modes**. The `ThemeProvider` (`src/components/providers/theme-provider.tsx`) handles theme switching. UI should look good in both modes.
+-   **Typography:** The 'Inter' font is used for everything. Keep typography clean and modern.
+-   **Spacing:** Use Tailwind's spacing utilities (`p-4`, `m-8`, `gap-2`). Spacing should be consistent and responsive.
+-   **Responsiveness:** **Mobile-first**. The layout must be flawless on all screen sizes.
+    -   The main breakpoint is `md` (768px).
+    -   **Desktop (`md` and up):** Uses the main header with a central navigation menu (`src/components/layout/Header.tsx`).
+    -   **Mobile (below `md`):** Uses a compact header and a floating navigation bar at the bottom of the screen for easy one-handed use (`src/components/layout/FloatingNav.tsx`).
+
+---
+
+## **5. Key Features & Interaction Patterns**
+
+-   **Page Transitions:** All pages use a standard fade-in and slide-up animation, applied by the `PageWrapper` component.
+-   **Interactive Accordions:** The Projects and Team pages use a full-height, horizontal accordion that expands on hover or tap. This is a signature interaction.
+-   **Timeline:** The About page features a vertically animated timeline that reveals events on scroll.
+-   **Admin Section:**
+    -   Located under `/admin`.
+    -   Provides a dashboard and settings pages to manage site content.
+    -   **All "database" operations are mutations on the Zustand store that persist to `localStorage`**. For example, adding a project calls `addProject` from the store, which updates the state and saves the new array to `localStorage`.
+    -   Features a file upload system that saves images to the `public/uploads/` directory.
+
+---
+
+## **6. How to Fulfill a Request**
+
+1.  **Identify the Goal:** Understand what the user wants to achieve (e.g., "add a new team member," "change the hero text," "make the header smaller").
+2.  **Locate the Right Files:**
+    -   For **visual or layout changes**, look in the relevant component file in `src/components/` or the page file in `src/app/`.
+    -   For **styling changes**, modify Tailwind classes directly on the elements. For theme-wide color changes, edit `src/app/globals.css`.
+    -   For **content changes** (like text or stats), modify the initial data in `src/lib/data.ts` or update the management UI in the `/admin` section.
+    -   For **adding, updating, or deleting items** (like projects or team members), you MUST modify the methods within the Zustand store at `src/lib/store.ts`.
+3.  **Apply the Changes:**
+    -   Adhere to the existing code style and patterns.
+    -   Use the established components (`GlassCard`, `Button`, etc.).
+    -   Ensure your changes are responsive and tested for both light and dark modes.
+    -   When adding new data, make sure it conforms to the types defined in `src/lib/data.ts`.
+4.  **Confirm and Explain:** Briefly explain what you changed and why, referencing the files you modified.

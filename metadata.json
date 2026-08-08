@@ -1,0 +1,8 @@
+{
+  "name": "DepthX Innovations",
+  "description": "Transforming scientific research into real-world patented innovation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
